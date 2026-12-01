@@ -1,0 +1,6 @@
+{
+  "name": "My Personal Hisab",
+  "description": "Single-user personal accounting, income, expense, udhar khata, bank/cash accounts, savings goals, reports, and encrypted Google Drive backup app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
